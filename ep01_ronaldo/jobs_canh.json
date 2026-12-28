@@ -1,0 +1,259 @@
+[
+ {
+  "id": "s01",
+  "prompt": "Ba Bong (the first attached image), a cheerful narrator, stands in a small cosy home recording studio holding his black microphone up, waving; behind him a big BLANK white board and a tiny soundproof foam wall, a desk lamp. Warm friendly mood. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ba_bong.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s02",
+  "prompt": "Morning in a small cheap bedroom. Ban (the attached image of the chubby man) lies on a single bed in his white undershirt, both hands on his belly, eyes wide open in shock, mouth open. His belly is now flat and hard like a rock; thin sunlight through the window. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ban.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s03",
+  "prompt": "Bright luxury bedroom bathroom area. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) stands in front of a big wall mirror lifting his black t-shirt to show a clear six-pack, tanned skin, shocked wide eyes, jaw dropped; mirror reflection shows the same man. Modern luxurious interior. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s04",
+  "prompt": "Luxury bedroom. the woman (the attached long-haired woman) sleeps peacefully on a huge white bed under a cream blanket. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) stands next to the bed in grey pyjama trousers and a plain black t-shirt, frozen with his eyes wide open and pupils tiny, sweat drop on his forehead. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg",
+   "art/raw/c_georgina.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s05",
+  "prompt": "Close medium shot. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) holds a smartphone up to his own face; the phone screen glows green with a big tick mark and a face-scan frame; his eyes sparkle and his mouth forms a happy shout. Luxury bedroom behind him, soft morning light. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s06",
+  "prompt": "Comic joke shot. A smartphone screen (held by a tanned cartoon hand) fills with a huge row of round zero symbols; next to it a small cartoon pocket calculator with arms and a face wearing a tiny party hat is holding a resignation letter (blank paper) and walking away crying. Clean pastel desk background. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s07",
+  "prompt": "the cartoon footballer (the attached tanned muscular man with a swept-up quiff) points one finger up and wags it in front of the viewer with a knowing smirk. Behind him a big round analog wall clock showing exactly 6 o'clock. Luxury bedroom morning. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s08",
+  "prompt": "Split-screen composition with a clear vertical divider: LEFT half, Ban (the attached image of the chubby man) sleeping in a messy bed hugging a pillow and an alarm clock, snoring bubble. RIGHT half, the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a grey sleeveless gym top and black shorts running on a treadmill in a modern gym, determined face. Same colour palette on both halves. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ban.jpg",
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s09",
+  "prompt": "the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a grey sleeveless gym top and black shorts lifts a heavy barbell overhead in a luxury private gym, sweat drops; next to him a tiny toy-sized red sports car with a small cartoon dripping oil can beside it (a funny image of a racing car that forgot an oil change). Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s10",
+  "prompt": "Breakfast table in a bright dining room. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a plain white t-shirt sits looking at a thought bubble hovering above him containing four crossed-out dream foods: a big burger, a bowl of french fries, a bottle of cola (blank label), a steaming bowl of Vietnamese pho. Each item has a big red X over it. He looks longingly. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s11",
+  "prompt": "the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a plain white t-shirt sits at a breakfast table and eats a very healthy plate: two boiled eggs, a piece of grilled fish, lean chicken, green vegetables, fruit slices, plus a tall glass of plain water. His face is slightly sad but disciplined. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s12",
+  "prompt": "A press conference table with microphones (no logos) and a dark blue backdrop (no text). the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a smart dark suit is lifting two plain bottles of fizzy drink with blank dark labels off the table with a calm look; in the foreground four surprised journalists with dropped jaws holding notebooks and mics. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s13",
+  "prompt": "the cartoon footballer (the attached tanned muscular man with a swept-up quiff) lies face down on a massage table in a modern recovery room while two physiotherapists in white polo shirts (blank) massage his legs and back; on the wall a blank monitor with a blank body-scan chart. Calm mood, soft light. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s14",
+  "prompt": "Split-screen with a clear vertical divider: LEFT half, Ban (the attached image of the chubby man) lies on a worn sofa with a hot-water pillow on his back, eating snacks while watching a TV that shows a blank colourful screen. RIGHT half, the cartoon footballer (the attached tanned muscular man with a swept-up quiff) lies on a treatment bed surrounded by a team of six specialists in white and green uniforms (blank) with tablets and ice packs, serious and busy. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ban.jpg",
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s15",
+  "prompt": "the cartoon footballer (the attached tanned muscular man with a swept-up quiff) sits alone on a bench in a quiet empty gym at golden hour, elbows on knees, looking thoughtful and calm; a soft light from a high window; sports bag next to him. A subtle light-bulb of understanding above his head. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s16",
+  "prompt": "the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a loose white shirt and dark trousers stands in the centre of a gigantic walk-in wardrobe the size of a shopping mall: endless rows of hanging clothes and shoe shelves, a glass cabinet of watches; he spreads his arms with an amused smile. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s17",
+  "prompt": "Luxury watch boutique. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a casual white shirt holds up a shiny wristwatch with a pleased face; behind the glass counter a polite salesperson (a new cartoon man in a black suit, bowing slightly, hands together) tilts his head asking a question; velvet display trays. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s18",
+  "prompt": "Close shot. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) gives a confident wink and a thumbs-up at the viewer, a round speech bubble above him containing only a big clock icon with a bed icon (no letters, no numbers); behind him a neat bed with a pillow. Boutique background blurred. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s19",
+  "prompt": "Busy city street. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a fitted black t-shirt stands in the middle of the pavement with arms spread; around him tall shop signs, billboards and shop windows all showing the same simple big capital letters \"CR7\" (use only those exact characters, no other text, no brand marks): a clothes shop, a perfume shop, a hotel entrance. Sunny. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s20",
+  "prompt": "the cartoon footballer (the attached tanned muscular man with a swept-up quiff) sits at a street food stall eating a bowl of pho with chopsticks looking embarrassed, while ten phones held by cartoon hands from all sides point at him filming. In the small inset circle at the corner, a night bar entrance with a big red prohibition sign over it. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s21",
+  "prompt": "Big football stadium at night, full of tens of thousands of blurred cheering fans with blank banners. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a plain red football jersey with a white number 7 on the chest (no logo, no badge), white shorts, red socks runs forward with the ball, intense focused face. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s22",
+  "prompt": "Same stadium. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in the same red number 7 jersey (no logo) has just missed a goal: he holds his head with both hands, the ball floats over the crossbar; above him a large cloud of angry social-media speech bubbles with thumbs-down icons and crying-laughing emoji (no readable text). Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s23",
+  "prompt": "Night, entrance of a luxurious house with warm light. the woman (the attached long-haired woman) stands in the doorway with open arms, and five small cartoon children aged 2 to 12 with dark-brown hair in casual pyjamas run out to hug the cartoon footballer (the attached tanned muscular man with a swept-up quiff) who is crouching with open arms and a warm tired smile; he wears his black t-shirt and grey trousers. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg",
+   "art/raw/c_georgina.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s24",
+  "prompt": "Warm family living room. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) in a plain black t-shirt sits on a sofa hugging two small children, the woman (the attached long-haired woman) sits beside him in cream pyjamas, the other three children sleeping on cushions; he looks soft and dreamy, eyes half-closed. Cozy lamp light. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg",
+   "art/raw/c_georgina.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s25",
+  "prompt": "Night bedroom. the cartoon footballer (the attached tanned muscular man with a swept-up quiff) lies in a huge bed in grey pyjamas looking up at the ceiling with a calm thoughtful face; above him a dream-style bubble showing a wall calendar with many pages flying off like leaves and a tiny dumbbell. Moonlight through the window. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s26",
+  "prompt": "Morning, back to a small cheap bedroom. Ban (the attached image of the chubby man) in his white undershirt sits up on his narrow bed stretching and blinking sleepily; on a small bedside table a baguette sandwich with fried egg wrapped in paper and a glass of iced tea. Alarm clock showing 6 o'clock. Sunbeam. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ban.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s27",
+  "prompt": "Ban (the attached image of the chubby man) sits on the edge of his bed looking down at his belly with both hands on its two folds, face droopy and sighing, sweat drop; a funny exaggerated sleepy mood, morning light, the small bedroom. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ban.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s28",
+  "prompt": "Ba Bong (the first attached image) in the home recording studio waving cheerfully with one hand and holding the microphone with the other; behind him a big blank white board with a large cartoon question mark and a simple red subscribe-button shape (blank, no text) and a bell icon. Friendly closing mood. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ba_bong.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ }
+]

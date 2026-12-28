@@ -1,0 +1,37 @@
+[
+ {
+  "id": "c_messi",
+  "prompt": "Character: a cartoon caricature of a world-famous Argentine footballer aged 39, 170 cm, slim compact athletic build, short dark-brown hair neatly combed, a short full dark beard, gentle shy half-smile, calm kind eyes, tanned skin. Outfit: plain light-grey fitted t-shirt and dark-grey shorts, white sneakers. Pose: standing front three-quarter view, arms relaxed, a little bashful smile.",
+  "refs": [],
+  "bg": "Full-body character on a plain light warm-grey studio background, no floor line, no props except those named, whole figure including shoes inside the frame with margin. One single figure only.",
+  "aspect": "3:4"
+ },
+ {
+  "id": "c_antonela",
+  "prompt": "Character: a cartoon woman aged 38, 168 cm, slim, long straight light-brown hair past the shoulders, warm olive skin, soft kind smile, wearing a simple light-blue summer dress and sandals. Pose: standing front three-quarter view, hands together, relaxed.",
+  "refs": [],
+  "bg": "Full-body character on a plain light warm-grey studio background, no floor line, no props except those named, whole figure including shoes inside the frame with margin. One single figure only.",
+  "aspect": "3:4"
+ },
+ {
+  "id": "c_sons",
+  "prompt": "Characters: THREE brothers standing side by side in a row facing the viewer, clearly different heights: the eldest aged 14, 165 cm, lanky, short dark-brown hair; the middle aged 11, 145 cm, light-brown wavy hair; the youngest aged 8, 128 cm, light-brown short hair, a gap-toothed grin. All wear plain casual t-shirts and shorts (different plain colours), sneakers, cheerful faces. Exactly three boys.",
+  "refs": [],
+  "bg": "Three full-body characters in a row on a plain light warm-grey studio background, no floor line, whole figures including shoes inside the frame with margin.",
+  "aspect": "4:3"
+ },
+ {
+  "id": "c_kid",
+  "prompt": "Character: a cartoon boy aged 12, 140 cm, small and thin for his age, short dark-brown hair, big determined brown eyes, a shy small smile, wearing a plain sky-blue-and-white vertical-striped football shirt without any logo, white shorts, simple sneakers. Pose: standing front three-quarter view, holding a small football under one arm.",
+  "refs": [],
+  "bg": "Full-body character on a plain light warm-grey studio background, no floor line, no props except those named, whole figure including shoes inside the frame with margin. One single figure only.",
+  "aspect": "3:4"
+ },
+ {
+  "id": "c_celia",
+  "prompt": "Character: a cartoon kind elderly grandmother aged 70, short grey hair in a neat bun, warm wrinkled smile, soft round face, wearing a plain cardigan in soft purple and a white blouse. Pose: front view from the waist up, hands folded gently, loving gentle smile.",
+  "refs": [],
+  "bg": "Half-body character on a plain light warm-grey studio background, one single figure only.",
+  "aspect": "3:4"
+ }
+]

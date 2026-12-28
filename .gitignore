@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+# file nặng / sinh lại được
+*.mp4
+*.mp3
+*.wav
+*.onnx
+*.npy
+ep01_ronaldo/dong/full/
+ep01_ronaldo/dong/full_en/
+ep01_ronaldo/dong/build/
+ep01_ronaldo/giong/
+ep01_ronaldo/out/
+ep0*/logs/
+ep0*/art/raw/_v*/
+assets/
+.env
+*.key

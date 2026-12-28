@@ -1,0 +1,30 @@
+[
+ {
+  "id": "s01",
+  "prompt": "Bo (the attached chibi boy: brown messy hair, beige cap worn backwards, black headphones around his neck, beige hoodie; keep his cute chibi proportions and face exactly) stands in a small cosy home recording studio holding a black microphone up in one hand and waving with the other, big friendly grin; behind him a big BLANK white board, a small soundproof foam wall, a desk lamp and a laptop. Warm friendly mood. Draw the room in the same flat cartoon style as the character.",
+  "refs": [
+   "art/raw/bo_vui_chao.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s28",
+  "prompt": "Bo (the attached chibi boy: brown messy hair, beige cap worn backwards, black headphones around his neck, beige hoodie; keep his cute chibi proportions and face exactly) stands in the same home recording studio waving cheerfully with one hand and holding the microphone with the other, pointing his smile at the viewer; behind him a big blank white board with a large cartoon question mark and a simple red subscribe-button shape (blank, no text) and a bell icon. Friendly closing mood. Same flat cartoon style as the character.",
+  "refs": [
+   "art/raw/bo_chi_nguoi_xem.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ },
+ {
+  "id": "s23",
+  "prompt": "Night, entrance of a luxurious house with warm light. the woman (the attached long-haired woman) stands in the doorway with open arms, and EXACTLY FIVE small cartoon children aged 2 to 12 with dark-brown hair in casual pyjamas (count them: four running down the steps toward him plus the smallest one holding the woman's hand in the doorway) run out to hug the cartoon footballer (the attached tanned muscular man with a swept-up quiff) who is crouching with open arms and a warm tired smile; he wears his black t-shirt and grey trousers. Keep the character exactly as in the attached image(s): same face, hair, skin tone and body.",
+  "refs": [
+   "art/raw/c_ronaldo.jpg",
+   "art/raw/c_georgina.jpg"
+  ],
+  "bg": "Vertical 9:16 full scene illustration, the painted background fills the whole frame edge to edge with no borders. All signs, screens, labels, scoreboards and banners are blank: no letters, no numbers (zeros allowed only where named). Each named character appears exactly once; faces fully drawn; same face, hair and body as the attached character image.",
+  "aspect": "9:16"
+ }
+]
