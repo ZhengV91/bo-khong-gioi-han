@@ -34,3 +34,7 @@ Repo này chứa **mã dựng, kịch bản, danh sách lệnh vẽ và ảnh đ
 ## Lưu ý
 
 Không có khoá API nào trong repo. Không đưa khoá Vbee, Gemini hay thông tin tài khoản Flow lên GitHub. Hình cầu thủ là hình biếm hoạ, không dùng logo câu lạc bộ.
+
+## Giấy phép
+
+MIT (xem `LICENSE`) cho mã, kịch bản và ảnh trong repo. Nhạc nền không kèm theo, người dùng tự lấy và ghi nguồn theo giấy phép của bài nhạc. Tên các cầu thủ chỉ dùng để kể chuyện, hình là hình biếm hoạ.
